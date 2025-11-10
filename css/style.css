@@ -24,7 +24,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #111;
+  background-color: #ffffff;
   padding: 15px 50px;
   border-bottom: 2px solid #00ff66;
   position: sticky;
@@ -45,7 +45,7 @@ header {
 
 .store-name {
   font-size: 1.3rem;
-  color: #00ff66;
+  color: #000000;
   letter-spacing: 2px;
 }
 
@@ -58,13 +58,13 @@ nav ul {
 
 nav ul li a {
   text-decoration: none;
-  color: #f5f5f5;
+  color: #000000;
   font-weight: 500;
   transition: color 0.3s ease;
 }
 
 nav ul li a:hover {
-  color: #00ff66;
+  color: #00180a;
 }
 
 /* ===== MENU MOBILE ===== */
@@ -87,7 +87,9 @@ nav ul li a:hover {
     width: 100%;
     padding: 20px 0;
   }
-
+  nav:hover{
+    background-color: #157d41;
+  }
   nav.active {
     display: block;
   }
